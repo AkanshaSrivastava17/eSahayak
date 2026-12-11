@@ -111,6 +111,7 @@ def run() -> list[dict]:
         "Misses fall through to the general assistant or a human. They are never given a fabricated status.",
         "",
     ]
+    config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     (config.REPORTS_DIR / "automation_demo_output.md").write_text("\n".join(lines))
     return results
 

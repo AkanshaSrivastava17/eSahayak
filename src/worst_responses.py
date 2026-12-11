@@ -244,6 +244,7 @@ def run() -> pd.DataFrame:
     eval_path = config.REPORTS_DIR / "evaluation_results.csv"
     evaluation = load_dataset(eval_path) if eval_path.exists() else None
     ranked = _risk_table(df, evaluation)
+    config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     ranked.drop(columns=["expected_response"]).to_csv(config.REPORTS_DIR / "risk_ranking.csv", index=False)
     worst = select_worst(df, evaluation)
     (config.REPORTS_DIR / "three_worst_responses.md").write_text(build_report(worst))

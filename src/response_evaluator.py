@@ -382,6 +382,8 @@ def run(df: pd.DataFrame | None = None) -> tuple[pd.DataFrame, dict]:
                              "low_score_review": config.LOW_SCORE_REVIEW_THRESHOLD,
                              "review_margin": config.REVIEW_MARGIN}
 
+    config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
+
     # Held-out challenge set: 24 hand-written responses with phrasings that do not
     # appear in the templates. It was written after the rules and never used to
     # tune them, so it is a fairer (if small) estimate of generalisation.
@@ -395,7 +397,6 @@ def run(df: pd.DataFrame | None = None) -> tuple[pd.DataFrame, dict]:
         metrics["holdout_challenge_set"] = h_metrics
         h_res.to_csv(config.REPORTS_DIR / "holdout_evaluation_results.csv", index=False)
 
-    config.REPORTS_DIR.mkdir(parents=True, exist_ok=True)
     merged.drop(columns=["error_explanation"], errors="ignore").to_csv(
         config.REPORTS_DIR / "evaluation_results.csv", index=False)
     (config.REPORTS_DIR / "evaluation_metrics.json").write_text(json.dumps(metrics, indent=2))

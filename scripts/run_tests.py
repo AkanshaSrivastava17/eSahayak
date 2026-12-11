@@ -26,6 +26,7 @@ SUITE_PURPOSE = {
 
 
 def main() -> int:
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
     cmd = [sys.executable, "-m", "pytest", "-q", f"--junitxml={XML}", "tests"]
     proc = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
     tree = ET.parse(XML)

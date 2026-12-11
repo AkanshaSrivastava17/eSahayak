@@ -98,31 +98,78 @@ eSahayak-Operations-Engineer/
 └── .gitignore
 ```
 
-## 6. Installation
+## 6. Setup & installation
+
+Clone the repository and install dependencies in a virtual environment (Python 3.11+):
 
 ```bash
-python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
+git clone https://github.com/AkanshaSrivastava17/eSahayak.git
+cd eSahayak
+
+# macOS / Linux
+python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## 7. Running it
+```powershell
+# Windows (PowerShell)
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+```
+
+## 7. Database initialization & running the project
+
+Runtime artefacts (`data/demo_orders.sqlite3`, `data/escalations.jsonl`, `reports/.pytest_junit.xml`, and Python/pytest caches) are excluded via `.gitignore` and recreated automatically as needed:
+
+- **Demo order database (`data/demo_orders.sqlite3`):** Defined in code (`SCHEMA` and `seed_demo_database()` in `src/automation/order_status_service.py`). Created automatically when you start the FastAPI server (`create_app()`), run `python run_pipeline.py`, or run the initializer directly:
+  ```bash
+  python -m src.automation.order_status_service
+  ```
+- **Escalation queue (`data/escalations.jsonl`):** Created automatically on the first escalated request by `EscalationManager.escalate()`.
+- **Output directories (`data/`, `reports/`, `reports/charts/`):** Created automatically by each script before writing files.
+
+### Run the full pipeline
 
 ```bash
-python run_pipeline.py                 # everything: data → analysis → evaluation → worst-3 → demo → tests → output check
+python run_pipeline.py                 # data → evaluation → analysis → worst-3 → demo DB & API demo → tests → output check
+```
 
-# or step by step
-python -m src.generate_dataset
-python -m src.response_evaluator
-python -m src.conversation_analysis
-python -m src.worst_responses
-python -m src.automation.demo
-python scripts/run_tests.py            # or: python -m pytest
+### Run modules individually
 
-# API
+```bash
+python -m src.generate_dataset                  # regenerate synthetic CSV/XLSX and ground truth
+python -m src.response_evaluator                # score responses & generate evaluation metrics + confusion matrix
+python -m src.conversation_analysis             # generate CSVs, conversation_analysis.xlsx and charts
+python -m src.worst_responses                   # compute risk ranking & three_worst_responses.md
+python -m src.automation.order_status_service   # initialize/reset data/demo_orders.sqlite3
+python -m src.automation.demo                   # run 18 end-to-end API/chat scenarios (uses an isolated temp DB)
+python scripts/run_tests.py                     # run pytest and update reports/test_results.md (or: python -m pytest)
+```
+
+### Run the FastAPI order-status server
+
+Starting the API automatically seeds `data/demo_orders.sqlite3` if it does not exist:
+
+```bash
 uvicorn src.automation.order_status_api:app --reload
-curl -H "X-Customer-Id: CUST-001" http://127.0.0.1:8000/orders/ES-100001/status
+```
 
-# Dashboard
+Test it in another terminal (or open `http://127.0.0.1:8000/docs`):
+
+```bash
+# macOS / Linux
+curl -H "X-Customer-Id: CUST-001" http://127.0.0.1:8000/orders/ES-100001/status
+```
+
+```powershell
+# Windows (PowerShell)
+Invoke-RestMethod -Headers @{"X-Customer-Id"="CUST-001"} http://127.0.0.1:8000/orders/ES-100001/status
+```
+
+### Run the Streamlit dashboard
+
+```bash
 streamlit run app.py
 ```
 

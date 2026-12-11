@@ -374,3 +374,8 @@ def build_service(db_path: Path = config.DEMO_ORDERS_DB, queue_path: Path | None
     """Factory used by the API and the demo."""
     kwargs = {"now": now} if now else {}
     return OrderStatusService(OrderRepository(db_path), EscalationManager(queue_path), **kwargs)
+
+
+if __name__ == "__main__":
+    path = seed_demo_database(config.DEMO_ORDERS_DB)
+    print(f"Seeded demo order database at {path}")
