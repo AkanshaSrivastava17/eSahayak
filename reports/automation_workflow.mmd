@@ -1,0 +1,22 @@
+flowchart TD
+    A([Customer message]) --> B{Order-status intent?}
+    B -- No --> Z1[Route to general assistant / support team]
+    B -- Yes --> C{Order ID present?}
+    C -- No --> C1[Ask for the order ID] --> A
+    C -- Yes --> D{Valid format ES-NNNNNN?}
+    D -- No --> D1[Ask customer to re-check the ID]
+    D -- Yes --> E{Customer authenticated?}
+    E -- No --> E1[Ask customer to sign in]
+    E -- Yes --> F[(Read order + status history<br/>read-only, authorised store)]
+    F -- DB error --> X1[Say status can't be checked now<br/>open HIGH ticket] --> H([Human agent queue])
+    F --> G{Order found and owned<br/>by this customer?}
+    G -- No --> G1[Same 'not found' message either way<br/>open ticket] --> H
+    G -- Yes --> V{Record valid?<br/>known status, legal transitions,<br/>sane timestamps, no dispute}
+    V -- No --> V1[Do NOT state a status<br/>'I can't confirm it from our records'<br/>open ticket] --> H
+    V -- Yes --> P{Customer reports a problem?}
+    P -- Yes --> P1[State recorded status with date<br/>open HIGH ticket] --> H
+    P -- No --> S{Status changed<br/>within stale window?}
+    S -- No --> S1[Give last recorded status as dated,<br/>not current; open ticket] --> H
+    S -- Yes --> R([Reply from verified record:<br/>status + last updated + safe explanation])
+    R --> L[(Structured audit log<br/>masked customer ID)]
+    H --> L

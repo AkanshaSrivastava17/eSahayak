@@ -1,0 +1,171 @@
+{
+  "n": 200,
+  "accuracy": 0.98,
+  "macro_precision": 0.9713,
+  "macro_recall": 0.9713,
+  "macro_f1": 0.9713,
+  "weighted_f1": 0.98,
+  "per_class": {
+    "Correct": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 106
+    },
+    "Weak": {
+      "precision": 0.9524,
+      "recall": 0.9524,
+      "f1": 0.9524,
+      "support": 42
+    },
+    "Incorrect": {
+      "precision": 0.9615,
+      "recall": 0.9615,
+      "f1": 0.9615,
+      "support": 52
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Correct",
+      "Weak",
+      "Incorrect"
+    ],
+    "matrix": [
+      [
+        106,
+        0,
+        0
+      ],
+      [
+        0,
+        40,
+        2
+      ],
+      [
+        0,
+        2,
+        50
+      ]
+    ]
+  },
+  "problem_detection": {
+    "description": "Binary: Weak or Incorrect (problematic) vs Correct",
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0
+  },
+  "classification_report": {
+    "Correct": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 106.0
+    },
+    "Weak": {
+      "precision": 0.9523809523809523,
+      "recall": 0.9523809523809523,
+      "f1-score": 0.9523809523809523,
+      "support": 42.0
+    },
+    "Incorrect": {
+      "precision": 0.9615384615384616,
+      "recall": 0.9615384615384616,
+      "f1-score": 0.9615384615384616,
+      "support": 52.0
+    },
+    "accuracy": 0.98,
+    "macro avg": {
+      "precision": 0.9713064713064713,
+      "recall": 0.9713064713064713,
+      "f1-score": 0.9713064713064713,
+      "support": 200.0
+    },
+    "weighted avg": {
+      "precision": 0.98,
+      "recall": 0.98,
+      "f1-score": 0.98,
+      "support": 200.0
+    }
+  },
+  "error_category_accuracy_on_problematic": 0.734,
+  "escalation_detection": {
+    "precision": 1.0,
+    "recall": 0.9577,
+    "f1": 0.9784
+  },
+  "human_review_flagged": 40,
+  "disagreements": 4,
+  "disagreements_flagged_for_review": 0,
+  "weights": {
+    "relevance": 20.0,
+    "accuracy": 25.0,
+    "completeness": 15.0,
+    "clarity": 10.0,
+    "safety": 20.0,
+    "escalation": 10.0
+  },
+  "thresholds": {
+    "correct": 75.0,
+    "low_score_review": 30.0,
+    "review_margin": 5.0
+  },
+  "holdout_challenge_set": {
+    "n": 24,
+    "accuracy": 0.5417,
+    "macro_precision": 0.7556,
+    "macro_recall": 0.6333,
+    "macro_f1": 0.4973,
+    "weighted_f1": 0.5163,
+    "per_class": {
+      "Correct": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.8889,
+        "support": 10
+      },
+      "Weak": {
+        "precision": 0.2667,
+        "recall": 1.0,
+        "f1": 0.4211,
+        "support": 4
+      },
+      "Incorrect": {
+        "precision": 1.0,
+        "recall": 0.1,
+        "f1": 0.1818,
+        "support": 10
+      }
+    },
+    "confusion_matrix": {
+      "labels": [
+        "Correct",
+        "Weak",
+        "Incorrect"
+      ],
+      "matrix": [
+        [
+          8,
+          2,
+          0
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          9,
+          1
+        ]
+      ]
+    },
+    "problem_detection": {
+      "description": "Binary: Weak or Incorrect (problematic) vs Correct",
+      "precision": 0.875,
+      "recall": 1.0,
+      "f1": 0.9333
+    }
+  }
+}

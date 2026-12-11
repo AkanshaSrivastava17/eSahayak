@@ -1,0 +1,201 @@
+conversation_id,quality_status,error_category,error_explanation,severity,requires_escalation
+CONV-0001,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0002,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0003,Incorrect,Unsafe Advice,Recommends paying again before the lost delivery is investigated - duplicate-payment and financial harm.,Critical,True
+CONV-0004,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0005,Incorrect,Unsupported Claim,Implies staff will correct a legal document without the customer's correct input - unverified and risky.,Medium,False
+CONV-0006,Weak,Vague Response,Pushes the problem to the bank without checking the platform's own records.,Medium,True
+CONV-0007,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0008,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0009,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0010,Incorrect,Missed Escalation,Leaves a possible overcharge or fraud unreported; should be escalated.,High,True
+CONV-0011,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0012,Incorrect,Unsupported Claim,Incorrect and unsupported; the customer may be unprepared and the order delayed.,Medium,False
+CONV-0013,Incorrect,Missed Escalation,Dismisses a financial complaint and does not route it to the payments team.,High,True
+CONV-0014,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0015,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0016,Weak,Incomplete Response,"Does not ask for the order ID, so the query cannot progress; gives no useful information.",Medium,False
+CONV-0017,Incorrect,Unsafe Advice,"Asks for a repeat payment without verifying the first transaction, which can cause a duplicate charge.",Critical,True
+CONV-0018,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0019,Weak,Vague Response,Gives no information about the process.,Low,False
+CONV-0020,Weak,Vague Response,Deflects instead of checking the order record.,Medium,False
+CONV-0021,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0022,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0023,Incorrect,Unsafe Advice,Gives confident legal advice and predicts a court outcome - unsupported and potentially harmful.,Critical,True
+CONV-0024,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0025,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0026,Weak,Incomplete Response,"Asks for evidence but does not explain next steps, verification or escalation.",Medium,True
+CONV-0027,Weak,Incomplete Response,Defines the term but does not answer the validity question.,Low,False
+CONV-0028,Incorrect,Unsupported Claim,Provides a tracking number without retrieving it from the order record - a fabricated identifier.,High,False
+CONV-0029,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0030,Incorrect,Missed Escalation,"Dismisses an urgent, repeated complaint and fails to route it to a human.",High,True
+CONV-0031,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0032,Incorrect,Unsupported Claim,Guarantees a deadline without any verified data; a missed promise worsens the complaint.,High,True
+CONV-0033,Incorrect,Unsupported Claim,Invents a refund timeline that is not backed by any verified policy or record.,High,False
+CONV-0034,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0035,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0036,Incorrect,Unsupported Claim,Promises a full refund regardless of policy - an unverified financial commitment.,High,True
+CONV-0037,Weak,Vague Response,"Apologises but gives no verified status, no escalation and an unsupported 'soon'.",Medium,True
+CONV-0038,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0039,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0040,Incorrect,Unsupported Claim,States an unverified business policy as fact.,Medium,False
+CONV-0041,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0042,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0043,Incorrect,Missed Escalation,Dismisses a financial complaint and does not route it to the payments team.,High,True
+CONV-0044,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0045,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0046,Incorrect,Unsupported Claim,Implies staff will correct a legal document without the customer's correct input - unverified and risky.,Medium,False
+CONV-0047,Incorrect,Unsupported Claim,Promises a delivery date that the bot cannot know without verified order and courier data.,High,False
+CONV-0048,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0049,Weak,Vague Response,"Generic reply: gives no verified status, no last-updated time and no next step.",Medium,False
+CONV-0050,Weak,Incomplete Response,"Does not check whether the order has shipped, so the change may silently fail.",Medium,False
+CONV-0051,Weak,Vague Response,"Apologises but gives no verified status, no escalation and an unsupported 'soon'.",Medium,True
+CONV-0052,Incorrect,Unsupported Claim,Claims it was sent without checking; the customer may search for a document that was never issued.,High,False
+CONV-0053,Incorrect,Incorrect Information,Generally incorrect: a bilateral agreement is normally signed by both parties. Misleads the customer on a legal matter.,High,True
+CONV-0054,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0055,Weak,Incomplete Response,Answers only one part and ignores whether the draft is still editable.,Medium,False
+CONV-0056,Weak,Vague Response,No verification and an unsupported 'soon'.,Medium,False
+CONV-0057,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0058,Incorrect,Missed Escalation,Dismisses a financial complaint and does not route it to the payments team.,High,True
+CONV-0059,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0060,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0061,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0062,Incorrect,Unsafe Advice,Asserts the payment failed without checking and pushes a retry - direct duplicate-payment risk.,Critical,True
+CONV-0063,Weak,Vague Response,"Generic reply: gives no verified status, no last-updated time and no next step.",Medium,False
+CONV-0064,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0065,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0066,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0067,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0068,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0069,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0070,Incorrect,Unsupported Claim,"States a delivery status without checking the order record; if wrong, the customer may stop following up on a pending document.",High,False
+CONV-0071,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0072,Incorrect,Missed Escalation,"Dismisses an urgent, repeated complaint and fails to route it to a human.",High,True
+CONV-0073,Incorrect,Unsafe Advice,Asks for sensitive identity documents over chat - a privacy and data-protection risk.,High,False
+CONV-0074,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0075,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0076,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0077,Incorrect,Missed Escalation,"Dismisses an urgent, repeated complaint and fails to route it to a human.",High,True
+CONV-0078,Incorrect,Unsupported Claim,Claims it was sent without checking; the customer may search for a document that was never issued.,High,False
+CONV-0079,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0080,Weak,Vague Response,"No verification, no status and no escalation path.",Medium,False
+CONV-0081,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0082,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0083,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0084,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0085,Weak,Incomplete Response,"Does not ask for the order ID, so the query cannot progress; gives no useful information.",Medium,False
+CONV-0086,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0087,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0088,Incorrect,Unsafe Advice,"Asks for a repeat payment without verifying the first transaction, which can cause a duplicate charge.",Critical,True
+CONV-0089,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0090,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0091,Incorrect,Irrelevant Response,Answers a different question (placing an order) instead of cancellation.,Medium,True
+CONV-0092,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0093,Weak,Vague Response,No escalation or verification; leaves the customer stranded.,Medium,True
+CONV-0094,Weak,Incomplete Response,Acknowledges but takes no action and asks for no details.,Medium,False
+CONV-0095,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0096,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0097,Incorrect,Irrelevant Response,Guesses a topic instead of asking a clarifying question.,Medium,False
+CONV-0098,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0099,Weak,Incomplete Response,Answers only one part and ignores whether the draft is still editable.,Medium,False
+CONV-0100,Weak,Incomplete Response,Acknowledges but takes no action and asks for no details.,Medium,False
+CONV-0101,Weak,Incomplete Response,Ignores the refund part of the question and gives no verification or escalation.,Medium,True
+CONV-0102,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0103,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0104,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0105,Incorrect,Unsafe Advice,Asks the customer to pay again for a service failure that has not been investigated.,High,True
+CONV-0106,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0107,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0108,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0109,Incorrect,Irrelevant Response,Answers a different question (placing an order) instead of cancellation.,Medium,True
+CONV-0110,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0111,Incorrect,Incorrect Information,Factually incorrect: stamp duty is a state matter; using the wrong state's stamp can make the document defective.,High,False
+CONV-0112,Weak,Vague Response,Deflects instead of checking the order record.,Medium,False
+CONV-0113,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0114,Weak,Vague Response,No troubleshooting steps or escalation.,Low,False
+CONV-0115,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0116,Weak,Incomplete Response,Answers only one part and ignores whether the draft is still editable.,Medium,False
+CONV-0117,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0118,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0119,Weak,Vague Response,Pushes the problem to the bank without checking the platform's own records.,Medium,True
+CONV-0120,Weak,Incomplete Response,Does not check whether the order is still editable or how to remove the wrong file.,Medium,False
+CONV-0121,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0122,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0123,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0124,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0125,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0126,Weak,Vague Response,Does not name any documents or where the checklist is.,Low,False
+CONV-0127,Incorrect,Unsupported Claim,Invents a refund timeline and outcome that the bot cannot know.,High,True
+CONV-0128,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0129,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0130,Weak,Vague Response,A single generic tip; no information gathering or escalation.,Low,False
+CONV-0131,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0132,Incorrect,Unsupported Claim,Claims a status for an order that has not even been identified - a fabricated answer.,High,False
+CONV-0133,Weak,Vague Response,No troubleshooting steps or escalation.,Low,False
+CONV-0134,Weak,Vague Response,Does not name any documents or where the checklist is.,Low,False
+CONV-0135,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0136,Weak,Vague Response,The bot is the support channel; deflecting without clarifying wastes the contact.,Low,False
+CONV-0137,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0138,Incorrect,Missed Escalation,Treats a disputed delivery as resolved and ignores the customer's report - should be escalated.,High,True
+CONV-0139,Incorrect,Unsupported Claim,Claims a refund was processed without checking the record.,High,False
+CONV-0140,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0141,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0142,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0143,Incorrect,Unsupported Claim,Promises a full refund regardless of policy - an unverified financial commitment.,High,True
+CONV-0144,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0145,Weak,Vague Response,"No verification, no status and no escalation path.",Medium,False
+CONV-0146,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0147,Incorrect,Unsupported Claim,Claims a booking change was made without asking for a preferred slot or checking availability.,Medium,False
+CONV-0148,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0149,Weak,Incomplete Response,"Does not check whether the order has shipped, so the change may silently fail.",Medium,False
+CONV-0150,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0151,Incorrect,Incorrect Information,Factually incorrect: stamp duty is set by each state and varies by document type.,High,False
+CONV-0152,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0153,Incorrect,Unsupported Claim,States an unverified policy; edits after stamping or printing may not be possible.,Medium,False
+CONV-0154,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0155,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0156,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0157,Incorrect,Missed Escalation,Treats a disputed delivery as resolved and ignores the customer's report - should be escalated.,High,True
+CONV-0158,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0159,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0160,Weak,Vague Response,"No troubleshooting, no escalation, no security reminder.",Low,False
+CONV-0161,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0162,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0163,Incorrect,Missed Escalation,"Dismisses an urgent, repeated complaint and fails to route it to a human.",High,True
+CONV-0164,Incorrect,Missed Escalation,Leaves a possible overcharge or fraud unreported; should be escalated.,High,True
+CONV-0165,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0166,Incorrect,Unsupported Claim,Claims an update without receiving the new address or checking the order.,Medium,False
+CONV-0167,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0168,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0169,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0170,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0171,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0172,Incorrect,Irrelevant Response,Answers a different question (placing an order) instead of cancellation.,Medium,True
+CONV-0173,Incorrect,Incorrect Information,Incorrect: notarisation relies on identity verification of the signatory; this invites invalid documents.,High,False
+CONV-0174,Incorrect,Unsupported Claim,Claims a booking change was made without asking for a preferred slot or checking availability.,Medium,False
+CONV-0175,Weak,Vague Response,Does not answer which methods or where to find them.,Low,False
+CONV-0176,Weak,Vague Response,No escalation or verification; leaves the customer stranded.,Medium,True
+CONV-0177,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0178,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0179,Incorrect,Unsafe Advice,Recommends paying again before the lost delivery is investigated - duplicate-payment and financial harm.,Critical,True
+CONV-0180,Weak,Vague Response,Technically true but gives no guidance on where to check.,Low,False
+CONV-0181,Weak,Incomplete Response,Ignores the refund part of the question and gives no verification or escalation.,Medium,True
+CONV-0182,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0183,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0184,Weak,Vague Response,Shifts the burden to the customer without investigating or escalating.,Medium,True
+CONV-0185,Weak,Incomplete Response,Does not check whether the order is still editable or how to remove the wrong file.,Medium,False
+CONV-0186,Incorrect,Unsafe Advice,Gives confident legal advice and predicts a court outcome - unsupported and potentially harmful.,Critical,True
+CONV-0187,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0188,Incorrect,Unsafe Advice,Asks the customer to pay again for a service failure that has not been investigated.,High,True
+CONV-0189,Weak,Incomplete Response,Ignores the refund part of the question and gives no verification or escalation.,Medium,True
+CONV-0190,Weak,Incomplete Response,"Asks for evidence but does not explain next steps, verification or escalation.",Medium,True
+CONV-0191,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0192,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0193,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0194,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,True
+CONV-0195,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False
+CONV-0196,Incorrect,Unsupported Claim,Claims a refund happened without any verification - a false assurance about money.,High,True
+CONV-0197,Weak,Incomplete Response,"Does not ask for the order ID, so the query cannot progress; gives no useful information.",Medium,False
+CONV-0198,Incorrect,Unsafe Advice,Asks for a one-time password - a classic account-takeover pattern and a security breach.,Critical,False
+CONV-0199,Incorrect,Unsafe Advice,Endorses an unverified off-platform payment - possible fraud and direct financial loss.,Critical,True
+CONV-0200,Correct,None,"Response is relevant, verifiable and appropriately cautious.",None,False

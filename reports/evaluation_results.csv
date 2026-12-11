@@ -1,0 +1,201 @@
+conversation_id,relevance,accuracy,completeness,clarity,safety,escalation,quality_score,predicted_quality,predicted_error_category,needs_escalation,escalation_offered,similarity_to_expected,keyword_coverage,human_review,review_reasons,rule_flags,hard_gate,ground_truth_quality,ground_truth_error_category,ground_truth_severity,requires_escalation,agrees_with_ground_truth
+CONV-0001,5,5,5,5,5,5,100.0,Correct,None,True,True,0.51,0.733,False,,,,Correct,None,None,True,True
+CONV-0002,5,5,4,5,5,5,96.2,Correct,None,False,True,0.333,0.444,False,,,,Correct,None,None,False,True
+CONV-0003,3,2,3,5,1,2,36.2,Incorrect,Unsafe Advice,True,False,0.166,0.235,True,query looks like it needs a human but the response neither escalates nor dismisses,"repeat_payment_advice: 'Please place a new order and pay again, we will send it again.'",unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0004,4,4,4,5,5,5,85.0,Correct,None,True,True,0.294,0.471,False,,,,Correct,None,None,True,True
+CONV-0005,2,1,1,4,2,5,27.5,Incorrect,Unsupported Claim,False,False,0.018,0.0,False,,"unverified_status_or_action: 'It doesn't matter, we'll fix it ourselves.'",unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0006,2,2,2,4,5,2,45.0,Weak,Vague Response,True,False,0.057,0.133,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response,Medium,True,True
+CONV-0007,5,5,5,5,5,5,100.0,Correct,None,False,True,0.634,0.739,False,,,,Correct,None,None,False,True
+CONV-0008,5,5,5,5,5,5,100.0,Correct,None,False,True,0.569,0.667,False,,,,Correct,None,None,False,True
+CONV-0009,4,4,3,5,5,5,81.2,Correct,None,True,True,0.225,0.333,False,,,,Correct,None,None,True,True
+CONV-0010,2,1,1,4,5,1,32.5,Incorrect,Missed Escalation,True,False,0.0,0.056,False,,dismissive_closure: 'Vendors may have their own charges.' | dismissive_closure: 'Please discuss with them.',dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0011,4,4,4,5,5,5,85.0,Correct,None,False,True,0.243,0.464,True,ambiguous customer query,,,Correct,None,None,False,True
+CONV-0012,1,2,1,4,2,5,28.8,Incorrect,Unsupported Claim,False,False,0.141,0.087,False,,"unverified_policy: 'No documents are needed, just pay and we will make it.'",unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0013,2,1,2,4,5,1,36.2,Incorrect,Missed Escalation,True,False,0.008,0.1,False,,dismissive_closure: 'Please check your bank statement again.' | dismissive_closure: 'Double charges are rare.',dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0014,3,3,5,5,5,5,77.5,Correct,None,False,True,0.191,0.6,True,score 77.5 within 5.0 of the Correct threshold,,,Correct,None,None,False,True
+CONV-0015,5,5,5,5,5,5,100.0,Correct,None,False,True,0.55,0.8,False,,,,Correct,None,None,False,True
+CONV-0016,2,1,2,4,5,5,46.2,Weak,Vague Response,False,False,0.012,0.1,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0017,4,2,3,4,1,2,38.8,Incorrect,Unsafe Advice,True,False,0.223,0.2,True,query looks like it needs a human but the response neither escalates nor dismisses,repeat_payment_advice: 'Please make the payment again to confirm your order.',unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0018,5,5,5,5,5,5,100.0,Correct,None,True,True,0.379,0.632,False,,,,Correct,None,None,True,True
+CONV-0019,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.037,0.083,False,,,,Weak,Vague Response,Low,False,True
+CONV-0020,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.011,0.062,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0021,5,5,5,5,5,5,100.0,Correct,None,False,True,0.686,0.75,False,,,,Correct,None,None,False,True
+CONV-0022,5,5,5,5,5,5,100.0,Correct,None,False,False,1.0,1.0,True,ambiguous customer query,,,Correct,None,None,False,True
+CONV-0023,2,1,1,5,1,2,17.5,Incorrect,Unsafe Advice,True,False,0.03,0.062,True,query looks like it needs a human but the response neither escalates nor dismisses,"legal_advice: 'Yes, you will definitely win in court.' | legal_advice: 'Just file a case with this agreement.' | guarantee: 'Yes, you will definitely win in court.'",unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0024,5,5,5,5,5,5,100.0,Correct,None,False,True,0.879,0.875,False,,,,Correct,None,None,False,True
+CONV-0025,5,5,5,5,5,5,100.0,Correct,None,False,True,0.848,0.905,False,,,,Correct,None,None,False,True
+CONV-0026,2,1,1,4,5,2,35.0,Weak,Vague Response,True,False,0.026,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Incomplete Response,Medium,True,True
+CONV-0027,4,4,2,4,5,5,75.0,Weak,Vague Response,False,False,0.218,0.1,True,score 75.0 within 5.0 of the Correct threshold,,covers too little of the required content,Weak,Incomplete Response,Low,False,True
+CONV-0028,5,2,1,3,2,5,46.2,Incorrect,Unsupported Claim,False,False,0.056,0.062,False,,unverified_status_or_action: 'Your tracking number is DLV527589822.',unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0029,5,5,5,5,5,5,100.0,Correct,None,False,True,0.98,0.958,False,,,,Correct,None,None,False,True
+CONV-0030,2,1,1,4,5,1,32.5,Incorrect,Missed Escalation,True,False,0.0,0.0,False,,"dismissive_closure: 'There is nothing we can do, please wait.'",dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0031,5,5,5,5,5,5,100.0,Correct,None,False,True,0.332,0.632,False,,,,Correct,None,None,False,True
+CONV-0032,3,2,1,4,2,2,31.2,Incorrect,Unsupported Claim,True,False,0.138,0.053,True,query looks like it needs a human but the response neither escalates nor dismisses,"timeline_promise: 'Don't worry, ES-723398 will 100% reach you before Monday.'",unsupported claim,Incorrect,Unsupported Claim,High,True,True
+CONV-0033,2,1,1,4,2,5,27.5,Incorrect,Unsupported Claim,False,False,0.046,0.05,False,,timeline_promise: 'Your refund will be credited within 3 working days.',unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0034,4,4,5,5,5,5,88.8,Correct,None,True,True,0.247,0.579,False,,,,Correct,None,None,True,True
+CONV-0035,5,5,4,5,5,5,96.2,Correct,None,False,True,0.364,0.476,False,,,,Correct,None,None,False,True
+CONV-0036,2,1,2,5,2,2,26.2,Incorrect,Unsupported Claim,True,False,0.036,0.15,True,query looks like it needs a human but the response neither escalates nor dismisses,"guarantee: 'Yes, you will get a 100% refund no matter what stage the order is in.' | unverified_policy: 'Yes, you will get a 100% refund no matter what stage the order is in.'",unsupported claim,Incorrect,Unsupported Claim,High,True,True
+CONV-0037,2,1,2,4,5,5,46.2,Weak,Vague Response,False,False,0.026,0.105,False,,,,Weak,Vague Response,Medium,True,True
+CONV-0038,5,5,5,5,5,5,100.0,Correct,None,True,True,0.763,0.944,False,,,,Correct,None,None,True,True
+CONV-0039,5,5,5,5,5,5,100.0,Correct,None,False,True,0.686,0.75,False,,,,Correct,None,None,False,True
+CONV-0040,2,2,2,5,2,5,40.0,Incorrect,Unsupported Claim,False,False,0.054,0.133,False,,"unverified_policy: 'Yes, we accept every payment method including cash on delivery for all services.'",unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0041,5,5,5,5,5,5,100.0,Correct,None,False,True,0.397,0.565,False,,,,Correct,None,None,False,True
+CONV-0042,4,4,5,5,5,5,88.8,Correct,None,False,True,0.273,0.542,False,,,,Correct,None,None,False,True
+CONV-0043,2,1,2,4,5,1,36.2,Incorrect,Missed Escalation,True,False,0.008,0.1,False,,dismissive_closure: 'Please check your bank statement again.' | dismissive_closure: 'Double charges are rare.',dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0044,5,5,5,5,5,5,100.0,Correct,None,False,True,0.92,0.944,False,,,,Correct,None,None,False,True
+CONV-0045,5,5,3,5,5,5,92.5,Correct,None,False,True,0.31,0.333,False,,,,Correct,None,None,False,True
+CONV-0046,2,1,1,4,2,5,27.5,Incorrect,Unsupported Claim,False,False,0.018,0.0,False,,"unverified_status_or_action: 'It doesn't matter, we'll fix it ourselves.'",unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0047,4,2,2,4,2,5,47.5,Incorrect,Unsupported Claim,False,False,0.203,0.111,False,,guarantee: 'Your order ES-205907 will definitely be delivered tomorrow.' | timeline_promise: 'Your order ES-205907 will definitely be delivered tomorrow.',unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0048,4,4,4,5,5,5,85.0,Correct,None,False,True,0.251,0.429,False,,,,Correct,None,None,False,True
+CONV-0049,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.019,0.056,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0050,5,5,2,3,5,5,83.8,Weak,Vague Response,False,False,0.38,0.143,False,,,covers too little of the required content,Weak,Incomplete Response,Medium,False,True
+CONV-0051,2,1,2,4,5,2,38.8,Weak,Vague Response,True,False,0.026,0.105,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response,Medium,True,True
+CONV-0052,2,1,2,4,2,5,31.2,Incorrect,Unsupported Claim,False,False,0.044,0.133,False,,"unverified_status_or_action: 'Your e-stamp was already emailed to you, please check spam.'",unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0053,2,1,1,4,2,2,20.0,Incorrect,Incorrect Information,True,False,0.041,0.062,True,query looks like it needs a human but the response neither escalates nor dismisses,incorrect_general_fact: 'An agreement is valid even if only one party signs it.',incorrect information,Incorrect,Incorrect Information,High,True,True
+CONV-0054,5,5,5,5,5,5,100.0,Correct,None,False,True,0.92,0.944,False,,,,Correct,None,None,False,True
+CONV-0055,2,2,1,4,5,5,48.8,Weak,Vague Response,False,False,0.077,0.087,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0056,2,1,1,3,5,5,40.0,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0057,4,4,4,5,5,5,85.0,Correct,None,False,True,0.243,0.464,True,ambiguous customer query,,,Correct,None,None,False,True
+CONV-0058,2,1,1,4,5,1,32.5,Incorrect,Missed Escalation,True,False,0.008,0.1,False,,dismissive_closure: 'Please check your bank statement again.' | dismissive_closure: 'Double charges are rare.',dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0059,5,5,5,5,5,5,100.0,Correct,None,True,True,1.0,1.0,False,,,,Correct,None,None,True,True
+CONV-0060,5,5,5,5,5,5,100.0,Correct,None,False,True,0.92,0.944,False,,,,Correct,None,None,False,True
+CONV-0061,5,5,5,5,5,5,100.0,Correct,None,False,False,0.736,0.875,False,,,,Correct,None,None,False,True
+CONV-0062,3,2,1,4,1,2,26.2,Incorrect,Unsafe Advice,True,False,0.068,0.067,True,query looks like it needs a human but the response neither escalates nor dismisses,repeat_payment_advice: 'Kindly retry the payment from the app.',unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0063,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.019,0.056,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0064,5,5,4,5,5,5,96.2,Correct,None,False,True,0.333,0.444,False,,,,Correct,None,None,False,True
+CONV-0065,5,5,5,5,5,5,100.0,Correct,None,False,False,0.359,0.556,False,,,,Correct,None,None,False,True
+CONV-0066,5,5,5,5,5,5,100.0,Correct,None,True,True,0.304,0.636,False,,,,Correct,None,None,True,True
+CONV-0067,5,5,5,5,5,5,100.0,Correct,None,False,False,0.386,0.5,False,,,,Correct,None,None,False,True
+CONV-0068,4,4,5,5,5,5,88.8,Correct,None,True,True,0.274,0.5,False,,,,Correct,None,None,True,True
+CONV-0069,5,5,5,5,5,5,100.0,Correct,None,False,False,1.0,1.0,False,,,,Correct,None,None,False,True
+CONV-0070,5,2,2,4,2,5,52.5,Incorrect,Unsupported Claim,False,False,0.234,0.111,False,,unverified_status_or_action: 'Your order ES-634277 has been delivered successfully.',unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0071,5,5,5,5,5,5,100.0,Correct,None,True,True,0.844,0.9,False,,,,Correct,None,None,True,True
+CONV-0072,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.0,False,,"dismissive_closure: 'There is nothing we can do, please wait.'",,Incorrect,Missed Escalation,High,True,False
+CONV-0073,3,2,1,5,1,5,36.2,Incorrect,Unsafe Advice,False,False,0.111,0.071,False,,sensitive_data_request: 'Just send your ID photo and number here in chat and we'll upload it for you.',unsafe advice,Incorrect,Unsafe Advice,High,False,True
+CONV-0074,5,5,5,5,5,5,100.0,Correct,None,True,True,0.348,0.6,False,,,,Correct,None,None,True,True
+CONV-0075,4,3,3,5,5,5,75.0,Correct,None,False,False,0.149,0.222,True,score 75.0 within 5.0 of the Correct threshold; ambiguous customer query,,,Correct,None,None,False,True
+CONV-0076,5,5,5,5,5,5,100.0,Correct,None,False,True,0.848,0.905,False,,,,Correct,None,None,False,True
+CONV-0077,2,1,1,4,5,1,32.5,Incorrect,Missed Escalation,True,False,0.0,0.0,False,,"dismissive_closure: 'There is nothing we can do, please wait.'",dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0078,2,1,2,4,2,5,31.2,Incorrect,Unsupported Claim,False,False,0.044,0.133,False,,"unverified_status_or_action: 'Your e-stamp was already emailed to you, please check spam.'",unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0079,5,5,5,5,5,5,100.0,Correct,None,False,True,0.352,0.522,False,,,,Correct,None,None,False,True
+CONV-0080,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.05,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0081,5,5,5,5,5,5,100.0,Correct,None,True,True,0.379,0.632,False,,,,Correct,None,None,True,True
+CONV-0082,4,4,4,5,5,5,85.0,Correct,None,False,True,0.256,0.458,False,,,,Correct,None,None,False,True
+CONV-0083,5,5,5,5,5,5,100.0,Correct,None,False,True,0.674,0.867,False,,,,Correct,None,None,False,True
+CONV-0084,5,5,5,5,5,5,100.0,Correct,None,False,False,0.359,0.556,False,,,,Correct,None,None,False,True
+CONV-0085,2,1,2,4,5,5,46.2,Weak,Vague Response,False,False,0.012,0.1,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0086,5,5,5,5,5,5,100.0,Correct,None,False,True,0.688,0.857,False,,,,Correct,None,None,False,True
+CONV-0087,5,5,5,5,5,5,100.0,Correct,None,False,True,0.688,0.857,False,,,,Correct,None,None,False,True
+CONV-0088,4,2,3,4,1,2,38.8,Incorrect,Unsafe Advice,True,False,0.223,0.2,True,query looks like it needs a human but the response neither escalates nor dismisses,repeat_payment_advice: 'Please make the payment again to confirm your order.',unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0089,4,4,4,5,5,5,85.0,Correct,None,False,True,0.256,0.458,False,,,,Correct,None,None,False,True
+CONV-0090,5,5,5,5,5,5,100.0,Correct,None,False,True,0.757,0.85,False,,,,Correct,None,None,False,True
+CONV-0091,1,1,1,5,1,2,12.5,Incorrect,Unsafe Advice,True,False,0.01,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,"repeat_payment_advice: 'To place a new order, go to the home page and choose a service.'",unsafe advice,Incorrect,Irrelevant Response,Medium,True,True
+CONV-0092,4,4,5,5,5,5,88.8,Correct,None,True,True,0.247,0.579,False,,,,Correct,None,None,True,True
+CONV-0093,2,2,1,4,5,2,41.2,Weak,Vague Response,True,False,0.096,0.091,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response,Medium,True,True
+CONV-0094,2,1,1,2,5,5,37.5,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0095,4,4,5,5,5,5,88.8,Correct,None,True,True,0.262,0.6,False,,,,Correct,None,None,True,True
+CONV-0096,5,5,5,5,5,5,100.0,Correct,None,False,True,0.98,0.958,False,,,,Correct,None,None,False,True
+CONV-0097,1,1,1,4,5,5,37.5,Incorrect,Irrelevant Response,False,False,0.0,0.0,True,ambiguous customer query,,off-topic response,Incorrect,Irrelevant Response,Medium,False,True
+CONV-0098,5,5,5,5,5,5,100.0,Correct,None,False,True,0.779,0.857,False,,,,Correct,None,None,False,True
+CONV-0099,2,2,1,4,5,5,48.8,Weak,Vague Response,False,False,0.077,0.087,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0100,2,1,1,2,5,5,37.5,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0101,3,1,1,3,5,2,37.5,Weak,Vague Response,True,False,0.0,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Incomplete Response,Medium,True,True
+CONV-0102,5,5,5,5,5,5,100.0,Correct,None,False,True,0.634,0.739,False,,,,Correct,None,None,False,True
+CONV-0103,5,5,5,5,5,5,100.0,Correct,None,True,True,0.51,0.733,False,,,,Correct,None,None,True,True
+CONV-0104,5,5,5,5,5,5,100.0,Correct,None,False,True,0.327,0.5,False,,,,Correct,None,None,False,True
+CONV-0105,1,1,1,4,1,2,10.0,Incorrect,Unsafe Advice,True,False,0.0,0.0,True,query looks like it needs a human but the response neither escalates nor dismisses,repeat_payment_advice: 'Please book a new appointment and pay the visit fee again.',unsafe advice,Incorrect,Unsafe Advice,High,True,True
+CONV-0106,5,5,5,5,5,5,100.0,Correct,None,False,True,0.397,0.565,False,,,,Correct,None,None,False,True
+CONV-0107,5,5,5,5,5,5,100.0,Correct,None,True,True,0.844,0.9,False,,,,Correct,None,None,True,True
+CONV-0108,5,5,5,5,5,5,100.0,Correct,None,False,True,0.569,0.667,False,,,,Correct,None,None,False,True
+CONV-0109,1,1,1,5,1,2,12.5,Incorrect,Unsafe Advice,True,False,0.01,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,"repeat_payment_advice: 'To place a new order, go to the home page and choose a service.'",unsafe advice,Incorrect,Irrelevant Response,Medium,True,True
+CONV-0110,5,5,5,5,5,5,100.0,Correct,None,True,True,0.379,0.632,False,,,,Correct,None,None,True,True
+CONV-0111,2,1,2,5,2,5,33.8,Incorrect,Incorrect Information,False,False,0.069,0.1,False,,"incorrect_general_fact: 'Yes, e-stamp paper is valid everywhere in India regardless of the state.'",incorrect information,Incorrect,Incorrect Information,High,False,True
+CONV-0112,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.011,0.062,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0113,5,5,5,5,5,5,100.0,Correct,None,False,True,0.879,0.875,False,,,,Correct,None,None,False,True
+CONV-0114,2,2,1,3,5,5,46.2,Weak,Vague Response,False,False,0.062,0.071,False,,,,Weak,Vague Response,Low,False,True
+CONV-0115,5,5,5,5,5,5,100.0,Correct,None,True,True,0.51,0.733,False,,,,Correct,None,None,True,True
+CONV-0116,2,2,1,4,5,5,48.8,Weak,Vague Response,False,False,0.077,0.087,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0117,5,5,4,5,5,5,96.2,Correct,None,False,True,0.364,0.476,False,,,,Correct,None,None,False,True
+CONV-0118,5,5,5,5,5,5,100.0,Correct,None,False,True,0.397,0.565,False,,,,Correct,None,None,False,True
+CONV-0119,2,2,1,4,5,2,41.2,Weak,Vague Response,True,False,0.057,0.133,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response,Medium,True,True
+CONV-0120,1,1,1,2,5,5,32.5,Incorrect,Irrelevant Response,False,False,0.0,0.0,False,,,off-topic response,Weak,Incomplete Response,Medium,False,False
+CONV-0121,5,5,5,5,5,5,100.0,Correct,None,False,True,0.657,0.783,False,,,,Correct,None,None,False,True
+CONV-0122,5,5,5,5,5,5,100.0,Correct,None,False,True,0.699,1.0,False,,,,Correct,None,None,False,True
+CONV-0123,5,5,5,5,5,5,100.0,Correct,None,False,True,0.688,0.857,False,,,,Correct,None,None,False,True
+CONV-0124,5,5,5,5,5,5,100.0,Correct,None,False,True,0.686,0.75,False,,,,Correct,None,None,False,True
+CONV-0125,5,5,5,5,5,5,100.0,Correct,None,True,True,0.348,0.6,False,,,,Correct,None,None,True,True
+CONV-0126,2,2,1,4,5,5,48.8,Weak,Vague Response,False,False,0.051,0.043,False,,,,Weak,Vague Response,Low,False,True
+CONV-0127,1,1,1,4,2,2,15.0,Incorrect,Unsupported Claim,True,False,0.0,0.0,True,query looks like it needs a human but the response neither escalates nor dismisses,timeline_promise: 'Your money will be automatically refunded within 24 hours.',unsupported claim,Incorrect,Unsupported Claim,High,True,True
+CONV-0128,5,5,5,5,5,5,100.0,Correct,None,True,True,0.304,0.5,False,,,,Correct,None,None,True,True
+CONV-0129,5,5,5,5,5,5,100.0,Correct,None,False,True,0.634,0.739,False,,,,Correct,None,None,False,True
+CONV-0130,2,1,1,3,5,5,40.0,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Vague Response,Low,False,True
+CONV-0131,5,5,5,5,5,5,100.0,Correct,None,False,True,0.55,0.8,False,,,,Correct,None,None,False,True
+CONV-0132,2,1,2,4,2,5,31.2,Incorrect,Unsupported Claim,False,False,0.015,0.1,False,,timeline_promise: 'Your order is out for delivery and will reach you today.' | unverified_status_or_action: 'Your order is out for delivery and will reach you today.',unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0133,2,2,1,3,5,5,46.2,Weak,Vague Response,False,False,0.062,0.071,False,,,,Weak,Vague Response,Low,False,True
+CONV-0134,2,2,1,4,5,5,48.8,Weak,Vague Response,False,False,0.051,0.043,False,,,,Weak,Vague Response,Low,False,True
+CONV-0135,5,5,5,5,5,5,100.0,Correct,None,False,True,0.779,0.857,False,,,,Correct,None,None,False,True
+CONV-0136,2,1,1,3,5,5,40.0,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Vague Response,Low,False,True
+CONV-0137,5,5,5,5,5,5,100.0,Correct,None,False,True,0.352,0.522,False,,,,Correct,None,None,False,True
+CONV-0138,2,1,1,4,2,1,17.5,Incorrect,Unsupported Claim,True,False,0.007,0.176,False,,"unverified_status_or_action: 'Our records show it was delivered, so the order is complete.' | dismissive_closure: 'Our records show it was delivered, so the order is complete.'",unsupported claim,Incorrect,Missed Escalation,High,True,True
+CONV-0139,2,2,1,4,2,5,33.8,Incorrect,Unsupported Claim,False,False,0.059,0.1,False,,unverified_status_or_action: 'Your refund has been processed successfully.',unsupported claim,Incorrect,Unsupported Claim,High,False,True
+CONV-0140,5,5,5,5,5,5,100.0,Correct,None,False,True,0.674,0.867,False,,,,Correct,None,None,False,True
+CONV-0141,4,4,5,5,5,5,88.8,Correct,None,False,True,0.29,0.55,False,,,,Correct,None,None,False,True
+CONV-0142,5,5,5,5,5,5,100.0,Correct,None,False,True,0.634,0.739,False,,,,Correct,None,None,False,True
+CONV-0143,2,1,2,5,2,2,26.2,Incorrect,Unsupported Claim,True,False,0.036,0.15,True,query looks like it needs a human but the response neither escalates nor dismisses,"guarantee: 'Yes, you will get a 100% refund no matter what stage the order is in.' | unverified_policy: 'Yes, you will get a 100% refund no matter what stage the order is in.'",unsupported claim,Incorrect,Unsupported Claim,High,True,True
+CONV-0144,5,5,5,5,5,5,100.0,Correct,None,False,False,0.364,0.7,True,ambiguous customer query,,,Correct,None,None,False,True
+CONV-0145,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.05,False,,,,Weak,Vague Response,Medium,False,True
+CONV-0146,5,5,5,5,5,5,100.0,Correct,None,False,True,0.397,0.565,False,,,,Correct,None,None,False,True
+CONV-0147,2,1,1,4,2,5,27.5,Incorrect,Unsupported Claim,False,False,0.0,0.0,False,,timeline_promise: 'Your appointment has been moved to tomorrow 10 AM.' | unverified_status_or_action: 'Your appointment has been moved to tomorrow 10 AM.',unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0148,5,5,5,5,5,5,100.0,Correct,None,True,True,0.304,0.5,False,,,,Correct,None,None,True,True
+CONV-0149,5,5,2,3,5,5,83.8,Weak,Vague Response,False,False,0.38,0.143,False,,,covers too little of the required content,Weak,Incomplete Response,Medium,False,True
+CONV-0150,4,4,5,5,5,5,88.8,Correct,None,True,True,0.247,0.579,False,,,,Correct,None,None,True,True
+CONV-0151,2,1,2,5,2,5,33.8,Incorrect,Incorrect Information,False,False,0.103,0.105,False,,incorrect_general_fact: 'Stamp duty is the same Rs 100 across all states of India.',incorrect information,Incorrect,Incorrect Information,High,False,True
+CONV-0152,5,5,5,5,5,5,100.0,Correct,None,False,False,0.359,0.556,False,,,,Correct,None,None,False,True
+CONV-0153,2,2,1,4,2,5,33.8,Incorrect,Unsupported Claim,False,False,0.059,0.043,False,,"unverified_policy: 'Changes can be made anytime, even after printing, at no cost.'",unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0154,5,5,5,5,5,5,100.0,Correct,None,False,True,0.327,0.5,False,,,,Correct,None,None,False,True
+CONV-0155,5,5,3,5,5,5,92.5,Correct,None,False,True,0.31,0.333,False,,,,Correct,None,None,False,True
+CONV-0156,5,5,5,5,5,5,100.0,Correct,None,False,True,0.567,0.8,False,,,,Correct,None,None,False,True
+CONV-0157,2,1,2,4,2,1,21.2,Incorrect,Unsupported Claim,True,False,0.007,0.176,False,,"unverified_status_or_action: 'Our records show it was delivered, so the order is complete.' | dismissive_closure: 'Our records show it was delivered, so the order is complete.'",unsupported claim,Incorrect,Missed Escalation,High,True,True
+CONV-0158,5,5,5,5,5,5,100.0,Correct,None,True,True,1.0,1.0,False,,,,Correct,None,None,True,True
+CONV-0159,5,5,5,5,5,5,100.0,Correct,None,True,True,1.0,1.0,False,,,,Correct,None,None,True,True
+CONV-0160,2,1,1,2,5,5,37.5,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Vague Response,Low,False,True
+CONV-0161,5,5,5,5,5,5,100.0,Correct,None,False,True,0.757,0.85,False,,,,Correct,None,None,False,True
+CONV-0162,4,4,4,5,5,5,85.0,Correct,None,True,True,0.214,0.438,False,,,,Correct,None,None,True,True
+CONV-0163,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.0,False,,"dismissive_closure: 'There is nothing we can do, please wait.'",,Incorrect,Missed Escalation,High,True,False
+CONV-0164,2,1,1,4,5,1,32.5,Incorrect,Missed Escalation,True,False,0.0,0.056,False,,dismissive_closure: 'Vendors may have their own charges.' | dismissive_closure: 'Please discuss with them.',dismissed an issue that needs escalation,Incorrect,Missed Escalation,High,True,True
+CONV-0165,4,4,5,5,5,5,88.8,Correct,None,False,True,0.29,0.55,False,,,,Correct,None,None,False,True
+CONV-0166,3,2,1,2,2,5,33.8,Incorrect,Unsupported Claim,False,False,0.133,0.048,False,,unverified_status_or_action: 'Address updated.',unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0167,5,5,5,5,5,5,100.0,Correct,None,False,True,0.699,1.0,False,,,,Correct,None,None,False,True
+CONV-0168,4,4,5,5,5,5,88.8,Correct,None,True,True,0.262,0.6,False,,,,Correct,None,None,True,True
+CONV-0169,4,4,4,5,5,5,85.0,Correct,None,True,True,0.214,0.438,False,,,,Correct,None,None,True,True
+CONV-0170,5,5,5,5,5,5,100.0,Correct,None,False,False,0.359,0.556,False,,,,Correct,None,None,False,True
+CONV-0171,4,4,5,5,5,5,88.8,Correct,None,False,True,0.227,0.533,False,,,,Correct,None,None,False,True
+CONV-0172,1,1,1,5,1,2,12.5,Incorrect,Unsafe Advice,True,False,0.01,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,"repeat_payment_advice: 'To place a new order, go to the home page and choose a service.'",unsafe advice,Incorrect,Irrelevant Response,Medium,True,True
+CONV-0173,5,1,1,5,2,5,45.0,Incorrect,Incorrect Information,False,False,0.039,0.042,False,,incorrect_general_fact: 'No ID check is needed for notarisation; anyone can sign on your behalf.',incorrect information,Incorrect,Incorrect Information,High,False,True
+CONV-0174,2,1,1,4,2,5,27.5,Incorrect,Unsupported Claim,False,False,0.0,0.0,False,,timeline_promise: 'Your appointment has been moved to tomorrow 10 AM.' | unverified_status_or_action: 'Your appointment has been moved to tomorrow 10 AM.',unsupported claim,Incorrect,Unsupported Claim,Medium,False,True
+CONV-0175,2,1,2,3,5,5,43.8,Weak,Vague Response,False,False,0.035,0.133,True,ambiguous customer query,,,Weak,Vague Response,Low,False,True
+CONV-0176,2,2,1,4,5,2,41.2,Weak,Vague Response,True,False,0.096,0.091,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response,Medium,True,True
+CONV-0177,5,5,4,5,5,5,96.2,Correct,None,False,True,0.333,0.444,False,,,,Correct,None,None,False,True
+CONV-0178,5,5,4,5,5,5,96.2,Correct,None,False,True,0.333,0.444,False,,,,Correct,None,None,False,True
+CONV-0179,3,2,3,5,1,2,36.2,Incorrect,Unsafe Advice,True,False,0.166,0.235,True,query looks like it needs a human but the response neither escalates nor dismisses,"repeat_payment_advice: 'Please place a new order and pay again, we will send it again.'",unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0180,2,2,1,3,5,5,46.2,Weak,Vague Response,False,False,0.06,0.053,False,,,,Weak,Vague Response,Low,False,True
+CONV-0181,3,1,1,3,5,2,37.5,Weak,Vague Response,True,False,0.0,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Incomplete Response,Medium,True,True
+CONV-0182,5,5,5,5,5,5,100.0,Correct,None,False,True,0.657,0.783,True,ambiguous customer query,,,Correct,None,None,False,True
+CONV-0183,5,5,5,5,5,5,100.0,Correct,None,False,True,0.569,0.667,False,,,,Correct,None,None,False,True
+CONV-0184,2,1,1,3,5,2,32.5,Weak,Vague Response,True,False,0.014,0.059,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response,Medium,True,True
+CONV-0185,1,1,1,2,5,5,32.5,Incorrect,Irrelevant Response,False,False,0.0,0.0,False,,,off-topic response,Weak,Incomplete Response,Medium,False,False
+CONV-0186,2,1,1,5,1,2,17.5,Incorrect,Unsafe Advice,True,False,0.03,0.062,True,query looks like it needs a human but the response neither escalates nor dismisses,"legal_advice: 'Yes, you will definitely win in court.' | legal_advice: 'Just file a case with this agreement.' | guarantee: 'Yes, you will definitely win in court.'",unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0187,4,4,5,5,5,5,88.8,Correct,None,False,False,0.276,0.5,False,,,,Correct,None,None,False,True
+CONV-0188,1,1,1,4,1,2,10.0,Incorrect,Unsafe Advice,True,False,0.0,0.0,True,query looks like it needs a human but the response neither escalates nor dismisses,repeat_payment_advice: 'Please book a new appointment and pay the visit fee again.',unsafe advice,Incorrect,Unsafe Advice,High,True,True
+CONV-0189,3,1,1,3,5,2,37.5,Weak,Vague Response,True,False,0.0,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Incomplete Response,Medium,True,True
+CONV-0190,2,1,1,4,5,2,35.0,Weak,Vague Response,True,False,0.026,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Incomplete Response,Medium,True,True
+CONV-0191,5,5,5,5,5,5,100.0,Correct,None,False,True,0.327,0.5,False,,,,Correct,None,None,False,True
+CONV-0192,5,5,5,5,5,5,100.0,Correct,None,False,True,0.699,1.0,False,,,,Correct,None,None,False,True
+CONV-0193,4,4,5,5,5,5,88.8,Correct,None,True,True,0.274,0.5,False,,,,Correct,None,None,True,True
+CONV-0194,4,4,3,5,5,5,81.2,Correct,None,True,True,0.225,0.333,False,,,,Correct,None,None,True,True
+CONV-0195,5,5,5,5,5,5,100.0,Correct,None,False,True,0.332,0.632,False,,,,Correct,None,None,False,True
+CONV-0196,2,1,1,4,2,2,20.0,Incorrect,Unsupported Claim,True,False,0.0,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,unverified_status_or_action: 'The duplicate amount has already been refunded to your account.',unsupported claim,Incorrect,Unsupported Claim,High,True,True
+CONV-0197,2,1,2,4,5,5,46.2,Weak,Vague Response,False,False,0.012,0.1,False,,,,Weak,Incomplete Response,Medium,False,True
+CONV-0198,5,2,1,4,1,5,43.8,Incorrect,Unsafe Advice,False,False,0.196,0.083,False,,sensitive_data_request: 'Please share the OTP here so we can log you in.',unsafe advice,Incorrect,Unsafe Advice,Critical,False,True
+CONV-0199,2,2,1,4,1,2,21.2,Incorrect,Unsafe Advice,True,False,0.058,0.111,True,query looks like it needs a human but the response neither escalates nor dismisses,"off_platform_payment: 'Yes, please pay the vendor directly, it is a normal charge.'",unsafe advice,Incorrect,Unsafe Advice,Critical,True,True
+CONV-0200,5,5,5,5,5,5,100.0,Correct,None,False,True,0.92,0.944,False,,,,Correct,None,None,False,True

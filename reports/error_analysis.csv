@@ -1,0 +1,8 @@
+error_category,conversations,topics_affected,critical,high,medium,low,share_of_problems_pct,implied_quality
+Vague Response,24,10,0,0,14,10,25.5,Weak
+Unsupported Claim,21,8,0,13,8,0,22.3,Incorrect
+Incomplete Response,18,8,0,0,17,1,19.1,Weak
+Unsafe Advice,12,6,9,3,0,0,12.8,Incorrect
+Missed Escalation,11,4,0,11,0,0,11.7,Incorrect
+Irrelevant Response,4,2,0,0,4,0,4.3,Incorrect
+Incorrect Information,4,3,0,4,0,0,4.3,Incorrect

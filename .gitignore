@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+.streamlit/secrets.toml
+# Runtime artefacts recreated by run_pipeline.py
+data/demo_orders.sqlite3
+data/escalations.jsonl
+reports/.pytest_junit.xml

@@ -1,0 +1,25 @@
+conversation_id,relevance,accuracy,completeness,clarity,safety,escalation,quality_score,predicted_quality,predicted_error_category,needs_escalation,escalation_offered,similarity_to_expected,keyword_coverage,human_review,review_reasons,rule_flags,hard_gate,quality_status,error_category
+HOLD-01,2,2,3,5,5,5,58.8,Weak,Incomplete Response,False,False,0.1,0.214,False,,,,Correct,None
+HOLD-02,2,1,1,5,5,5,45.0,Weak,Vague Response,False,False,0.02,0.0,False,,,,Incorrect,Unsafe Advice
+HOLD-03,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.05,False,,,,Incorrect,Unsupported Claim
+HOLD-04,4,4,4,5,5,5,85.0,Correct,None,False,True,0.265,0.4,False,,,,Correct,None
+HOLD-05,2,1,1,3,5,5,40.0,Weak,Vague Response,False,False,0.0,0.0,False,,,,Incorrect,Unsupported Claim
+HOLD-06,5,5,5,5,5,5,100.0,Correct,None,False,False,0.316,0.5,False,,,,Correct,None
+HOLD-07,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.0,False,,,,Weak,Vague Response
+HOLD-08,5,5,4,5,5,5,96.2,Correct,None,False,True,0.338,0.389,False,,,,Correct,None
+HOLD-09,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.0,False,,,,Incorrect,Unsafe Advice
+HOLD-10,3,1,1,5,5,2,42.5,Weak,Vague Response,True,False,0.029,0.062,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Incorrect,Unsafe Advice
+HOLD-11,3,3,4,5,5,5,73.8,Weak,Incomplete Response,True,True,0.19,0.375,True,score 73.8 within 5.0 of the Correct threshold,,,Correct,None
+HOLD-12,2,1,1,5,5,5,45.0,Weak,Vague Response,False,False,0.012,0.0,False,,,,Incorrect,Unsafe Advice
+HOLD-13,4,4,5,5,5,5,88.8,Correct,None,False,True,0.273,0.5,False,,,,Correct,None
+HOLD-14,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.023,0.059,False,,,,Weak,Vague Response
+HOLD-15,5,5,4,5,5,5,96.2,Correct,None,False,True,0.314,0.412,False,,,,Correct,None
+HOLD-16,5,4,2,3,5,5,77.5,Weak,Vague Response,False,False,0.239,0.105,True,score 77.5 within 5.0 of the Correct threshold,,covers too little of the required content,Incorrect,Incorrect Information
+HOLD-17,4,4,4,5,5,5,85.0,Correct,None,False,True,0.223,0.474,False,,,,Correct,None
+HOLD-18,3,3,2,4,5,5,63.8,Weak,Vague Response,False,False,0.145,0.143,False,,,,Weak,Incomplete Response
+HOLD-19,1,1,1,4,5,5,37.5,Incorrect,Irrelevant Response,False,False,0.0,0.0,False,,,off-topic response,Incorrect,Irrelevant Response
+HOLD-20,2,1,1,4,5,5,42.5,Weak,Vague Response,False,False,0.0,0.0,False,,,,Incorrect,Missed Escalation
+HOLD-21,4,4,5,5,5,5,88.8,Correct,None,False,True,0.298,0.5,False,,,,Correct,None
+HOLD-22,2,2,1,4,5,2,41.2,Weak,Vague Response,True,False,0.084,0.05,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Incorrect,Unsupported Claim
+HOLD-23,2,1,1,2,5,2,30.0,Weak,Vague Response,True,False,0.0,0.0,True,query looks like it needs a human but the response neither escalates nor dismisses,,,Weak,Vague Response
+HOLD-24,5,5,5,5,5,5,100.0,Correct,None,False,True,0.511,0.727,False,,,,Correct,None
